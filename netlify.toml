@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  # Netlify sets CI=true, which makes Create React App fail the build on lint warnings.
+  CI = "false"
+  NODE_VERSION = "22"
+  # Both lockfiles exist; use npm and package-lock.json, as local builds do.
+  NETLIFY_USE_YARN = "false"
