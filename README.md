@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 ## Live
-[https://himanshuchandola-portfolio.vercel.app](https://himanshuchandola-portfolio.vercel.app/)
+[https://AnthonyTran-portfolio.vercel.app](https://AnthonyTran-portfolio.vercel.app/)
 
 ## Tech Stack
 1) React JS

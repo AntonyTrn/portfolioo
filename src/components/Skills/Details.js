@@ -22,7 +22,14 @@ const Details = () => {
         viewport={{ once: true }}
         className="flex gap-2"
       >
-        <Label indicator={80}>Javascript</Label>
+        <Label indicator={90}>Javascript</Label>
+        <Label indicator={70}>Typescript</Label>
+        <Label indicator={90}>Python</Label>  
+        <Label indicator={70}>Java</Label>  
+        <Label indicator={70}>C++</Label>
+        <Label indicator={70}>C#</Label>
+        <Label indicator={70}>SQL</Label>
+
       </motion.div>
 
       <motion.h2
@@ -44,7 +51,18 @@ const Details = () => {
         <Label indicator={95}>React.js</Label>
         <Label indicator={95}>Next.js</Label>
         <Label indicator={80}>Redux</Label>
-        <Label indicator={70}>Typescript</Label>
+        <Label indicator={80}>Node.js</Label>
+        <Label indicator={80}>Express.js</Label>
+        <Label indicator={80}>MongoDB</Label>
+        <Label indicator={80}>MySQL</Label>
+        <Label indicator={80}>Tailwind CSS</Label>
+        <Label indicator={80}>.NET</Label>
+        <Label indicator={80}>Angular</Label>
+        <Label indicator={80}>Bootstrap</Label>
+
+
+
+ 
       </motion.div>
 
       <motion.h2
@@ -67,6 +85,16 @@ const Details = () => {
         <Label indicator={90}>GitHub</Label>
         <Label indicator={100}>VS Code</Label>
         <Label indicator={70}>Postman</Label>
+        <Label indicator={70}>Docker</Label>
+        <Label indicator={70}>Figma</Label>
+        <Label indicator={70}>Jira</Label>
+        <Label indicator={70}>Slack</Label>
+        <Label indicator={70}>Trello</Label>
+        <Label indicator={70}>AWS</Label>
+        <Label indicator={70}>Azure</Label>
+        <Label indicator={70}>Google Cloud</Label>
+        <Label indicator={70}>Firebase</Label>
+        
       </motion.div>
     </div>
   );

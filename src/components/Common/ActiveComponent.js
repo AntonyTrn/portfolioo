@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import AvailableForHire from "./AvailableForHire";
 import TagLine from "./TagLine";
 import { motion } from "framer-motion";
-import HeaderTechStack from "./HeaderTechStack";
+import ResumeSection from "./HeaderTechStack";
 
 const ActiveComponent = () => {
   const [currentComponentIndex, setCurrentComponentIndex] = useState(0);
@@ -14,7 +14,7 @@ const ActiveComponent = () => {
       } else if (currentComponentIndex === 1) {
         setCurrentComponentIndex(2);
       }
-    }, 4000); // 4 seconds in milliseconds
+    }, 1); // 4 seconds in milliseconds
 
     return () => clearTimeout(timeout);
   }, [currentComponentIndex]);
@@ -25,7 +25,7 @@ const ActiveComponent = () => {
   } else if (currentComponentIndex === 1) {
     ActiveComponent = TagLine;
   } else {
-    ActiveComponent = HeaderTechStack;
+    ActiveComponent = ResumeSection;
   }
   return (
     <motion.div

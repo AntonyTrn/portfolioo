@@ -13,7 +13,7 @@ export const projectsData = [
     title: "E-Paper Amar Ujala ",
     description: "Amar Ujala Hindi E-Newspaper with all available cities.",
     live: "https://epaper-amar-ujala-hindi.netlify.app/",
-    code: "https://github.com/himanshuchandola/Amar-Ujala-E-Paper",
+    code: "https://github.com/AnthonyTran/Amar-Ujala-E-Paper",
     tech: ["React.js"],
     featured: false,
   },
@@ -24,19 +24,19 @@ export const projectsData = [
     description:
       "Track My Expenses is a web app that helps to manage your personal Expenses with beautiful utilities like charts and calculative paying of dues.",
     live: "https://track-my-expenses-4th-sem-project-gehu.netlify.app/",
-    code: "https://github.com/himanshuchandola/Track-My-Expenses",
+    code: "https://github.com/AnthonyTran/Track-My-Expenses",
     tech: ["React.js"],
     featured: false,
   },
   {
     id: 3,
     thumbnail:
-      "https://raw.githubusercontent.com/himanshuchandola/E-Voting-Web-System/main/readme%20images/image-007.jpg",
+      "https://raw.githubusercontent.com/AnthonyTran/E-Voting-Web-System/main/readme%20images/image-007.jpg",
     title: "Matdaan - E-Voting System ",
     description:
       "A Interactive Way To Solve Conventional Voting via E-Voting. ",
-    live: "https://github.com/himanshuchandola/E-Voting-Web-System",
-    code: "https://github.com/himanshuchandola/E-Voting-Web-System",
+    live: "https://github.com/AnthonyTran/E-Voting-Web-System",
+    code: "https://github.com/AnthonyTran/E-Voting-Web-System",
     tech: ["HTMl5, PHP, CSS3, Bootstrap, MySQL"],
     featured: false,
   },
@@ -94,7 +94,7 @@ const Projects = () => {
       <span>
         For More Projects and Other work visit my{" "}
         <a
-          href="https://github.com/himanshuchandola?tab=repositories&q=&type=source&language=&sort="
+          href="https://github.com/AnthonyTran?tab=repositories&q=&type=source&language=&sort="
           style={{ fontWeight: "bold", color: "red" }}
         >
           GitHub

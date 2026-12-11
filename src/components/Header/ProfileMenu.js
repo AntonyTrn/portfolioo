@@ -45,6 +45,7 @@ export default function ProfileMenu() {
               Expertise
             </Link>
           </li>
+{/*           
           <li className="border-b dark:border-white/5 border-black/5">
             <Link
               to="projects"
@@ -56,7 +57,7 @@ export default function ProfileMenu() {
             >
               Projects
             </Link>
-          </li>
+          </li> */}
           <li>
             <Link
               to="contact"

@@ -42,7 +42,6 @@ function App() {
           </motion.div>
           <About />
           <SkillsPage />
-          <Projects />
           <Contact />
           <AppFooter />
           <SpeedInsights />

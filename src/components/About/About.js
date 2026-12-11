@@ -14,7 +14,7 @@ const About = () => {
     <Section
       id="about"
       title="Overview"
-      subtitle="Frontend Web Developer"
+      subtitle="Software Engineer"
       className="relative"
     >
       <img
@@ -44,12 +44,13 @@ const About = () => {
           </h4>
           <div className="bg-white dark:bg-[#101111] p-5 rounded-3xl shadow-lg shadow-gray-400/50 dark:shadow-black/30 ">
             <p className="text-base font-light">
-              Hi, I am <span className="font-semibold">Himanshu Chandola</span>{" "}
+              Hi, I am <span className="font-semibold">Anthony Tran</span>{" "}
               I am a{" "}
-              <span className="font-semibold">Frontend Web Developer</span>. I
-              am proficient in ReactJS. I am looking for new opportunities to
-              implement and increase my skills in software development and web
-              development.
+              <span className="font-semibold">Software Engineer</span> and a{" "}
+              <span className="font-semibold">Master's student</span> in
+              Computer Science at Georgia Tech (OMSCS). I am proficient in
+              ReactJS. I am looking for new opportunities to
+              implement and increase my skills in software engineering and tech.
             </p>
           </div>
 
@@ -63,8 +64,8 @@ const About = () => {
                 <HiOutlineBuildingOffice className="h-5 w-5 text-white" />
               </div>
             }
-            title="Feb 2024 - Current"
-            desc="Frontend Developer at Exiliensoft Consulting Services."
+            title="Nov 2025 - Current"
+            desc="Full Stack Software Engineer @ Dialed Health."
           />
 
           <FeaturedCard
@@ -73,9 +74,42 @@ const About = () => {
                 <HiOutlineBuildingOffice className="h-5 w-5 text-white" />
               </div>
             }
-            title="June 2022 - Jan 2024"
-            desc="Software Developer at Source Soft Solutions Pvt. Ltd."
+            title="Apr 2025 - Nov 2025"
+            desc="Software Engineer (Part-Time) @ The MusicU."
           />
+
+          <FeaturedCard
+            icon={
+              <div className="rounded-xl bg-amber-400 p-3.5 dark:bg-amber-400">
+                <HiOutlineBuildingOffice className="h-5 w-5 text-white" />
+              </div>
+            }
+            title="Oct 2024 - Jun 2025"
+            desc="IT Automation Support Specialist @ Clear Business and Innovative Solutions."
+          />
+
+          
+          <FeaturedCard
+            icon={
+              <div className="rounded-xl bg-amber-400 p-3.5 dark:bg-amber-400">
+                <HiOutlineBuildingOffice className="h-5 w-5 text-white" />
+              </div>
+            }
+            title="May 2024 - Sep 2024"
+            desc="Software Developer @ Pound Pain Tech "
+          />
+
+          
+          <FeaturedCard
+            icon={
+              <div className="rounded-xl bg-amber-400 p-3.5 dark:bg-amber-400">
+                <HiOutlineBuildingOffice className="h-5 w-5 text-white" />
+              </div>
+            }
+            title="Starting Feb 2023"
+            desc="Freelance Web Developer in Orange County, CA"
+          />
+
 
           <h4 className="text-2xl font-medium text-amber-600 dark:text-amber-300">
             <Reveal width="100%">Education</Reveal>
@@ -87,8 +121,18 @@ const About = () => {
                 <FaGraduationCap className="h-5 w-5 text-white" />
               </div>
             }
-            title="August 2020 - June 2022"
-            desc="MCA ( Master of Computer Applications ) from Graphic Era Hill University."
+            title="In Progress - est. May 2028"
+            desc="MS Computer Science (OMSCS) from Georgia Institute of Technology"
+          />
+
+          <FeaturedCard
+            icon={
+              <div className="rounded-xl bg-amber-400 p-3.5 dark:bg-amber-400">
+                <FaGraduationCap className="h-5 w-5 text-white" />
+              </div>
+            }
+            title="August 2020 - Dec 2023"
+            desc="BS Computer Science from California State University, Long Beach" 
           />
         </motion.div>
       </motion.div>
