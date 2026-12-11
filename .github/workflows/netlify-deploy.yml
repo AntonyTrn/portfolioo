@@ -1,0 +1,40 @@
+name: Deploy to Netlify
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: netlify-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      # anthonytran.netlify.app (a site ID is not a secret)
+      NETLIFY_SITE_ID: bbd40008-e8e0-4d0a-b1cc-b0f8667f2ff0
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        # CI=true makes Create React App fail the build on lint warnings.
+        run: CI=false npm run build
+
+      - name: Deploy to Netlify (production)
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: npx --yes netlify-cli deploy --prod --dir=build --message "GitHub Actions ${{ github.sha }}"
+
+      - name: Skip deploy (secret not set)
+        if: env.NETLIFY_AUTH_TOKEN == ''
+        run: echo "::warning::NETLIFY_AUTH_TOKEN secret is not set, so the build was not deployed."
